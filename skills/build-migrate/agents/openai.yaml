@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build migrate"
+  short_description: "Migrate Heroku, Render, Vercel or AWS apps to Build"
+  default_prompt: "Use $build-migrate to migrate the selected application to Build.io and verify application and data separately."

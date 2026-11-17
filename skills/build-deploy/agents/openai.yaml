@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build deploy"
+  short_description: "Deploy and verify apps on Build.io"
+  default_prompt: "Use $build-deploy to deploy the selected app or template to Build.io and verify its behavior."

@@ -1,0 +1,28 @@
+name: Validate skills
+
+on:
+  push:
+    branches: [main, staging]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install the Agent Skills reference validator
+        run: python -m pip install -r requirements-dev.txt
+      - name: Validate both skills
+        run: |
+          agentskills validate skills/build-deploy
+          agentskills validate skills/build-migrate
+      - name: Test deployment helpers without a templates checkout
+        run: python -m unittest discover -s skills/build-deploy/tests -v
