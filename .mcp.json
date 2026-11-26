@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "build": {
+      "type": "http",
+      "url": "https://app.adamantium.io/api/mcp",
+      "oauth": {
+        "scopes": "mcp:read mcp:write"
+      }
+    }
+  }
+}
