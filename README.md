@@ -1,6 +1,6 @@
 # Build.io plugin
 
-Use Build.io from Claude Code or Codex. The plugin has skills to deploy and migrate apps. It also connects to the Build MCP server at `https://app.adamantium.io/api/mcp`.
+Use Build.io from Claude Code or Codex. The plugin has skills to deploy and migrate apps. It also connects to the Build MCP server at `https://app.build.io/api/mcp`.
 
 ## Contents
 
@@ -15,10 +15,10 @@ Install the plugin and start a session. The client opens the browser for OAuth s
 
 ### Install in Claude Code
 
-Run these commands from any folder. The branch is `feat/setup-agent-plugin-stg`. Remove `#feat/setup-agent-plugin-stg` after it is merged to `main`.
+Run these commands from any folder.
 
 ```sh
-claude plugin marketplace add buildio/skills#feat/setup-agent-plugin-stg
+claude plugin marketplace add buildio/skills
 claude plugin install build@build
 ```
 
@@ -33,10 +33,10 @@ claude plugin marketplace remove build
 
 ### Install in Codex
 
-Run these commands from any folder. Remove `--ref feat/setup-agent-plugin-stg` after it is merged to `main`.
+Run these commands from any folder.
 
 ```sh
-codex plugin marketplace add buildio/skills --ref feat/setup-agent-plugin-stg
+codex plugin marketplace add buildio/skills
 codex plugin add build@build
 ```
 
@@ -51,20 +51,13 @@ codex plugin marketplace remove build
 
 ### Install with npx
 
-This installs the plugin in every supported tool that you have. It reads only the default branch, so use it after the merge to `main`:
+This installs the plugin in every supported tool that you have:
 
 ```sh
 npx plugins add buildio/skills
 ```
 
-To use the feature branch before the merge, clone it first:
-
-```sh
-git clone --branch feat/setup-agent-plugin-stg https://github.com/buildio/skills.git /tmp/build-skills
-npx plugins add /tmp/build-skills
-```
-
-Use `--target` to pick one tool only. To see what it finds without an install, run `npx plugins discover /tmp/build-skills`.
+Use `--target` to pick one tool only. To see what it finds without an install, run `npx plugins discover buildio/skills`.
 
 ### Test from a local copy
 
