@@ -1,0 +1,32 @@
+{
+  "name": "build",
+  "version": "0.1.0",
+  "description": "Use the Build.io platform API (apps, pipelines, builds, addons, teams) through the Build MCP server.",
+  "author": {
+    "name": "Build.io",
+    "url": "https://build.io/"
+  },
+  "homepage": "https://build.io/",
+  "keywords": [
+    "build.io",
+    "deployment",
+    "infrastructure",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Build.io",
+    "shortDescription": "Manage Build.io apps",
+    "longDescription": "Inspect and manage Build.io apps, pipelines, builds, deployments, dynos, domains, config vars, addons, namespaces, and teams through the Build MCP server. It is for Build.io users who sign in with OAuth. It reaches only what the signed-in user can access. Changes need the mcp:write scope, and the model asks before it restarts or scales an app.",
+    "developerName": "Build.io",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://build.io/",
+    "supportURL": "https://build.io/support",
+    "privacyPolicyURL": "https://build.io/privacy/",
+    "termsOfServiceURL": "https://build.io/terms/"
+  }
+}

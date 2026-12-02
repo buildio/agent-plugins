@@ -1,0 +1,7 @@
+{
+  "name": "build",
+  "owner": { "name": "Build.io", "url": "https://build.io/" },
+  "plugins": [
+    { "name": "build", "source": "./", "description": "Use the Build.io platform API (apps, pipelines, builds, addons, teams) through the Build MCP server." }
+  ]
+}

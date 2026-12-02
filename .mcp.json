@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "build": {
+      "type": "http",
+      "url": "https://app.build.io/api/mcp",
+      "oauth": {
+        "scopes": "mcp:read mcp:write"
+      }
+    }
+  }
+}
