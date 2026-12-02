@@ -18,7 +18,7 @@ Install the plugin and start a session. The client opens the browser for OAuth s
 Run these commands from any folder.
 
 ```sh
-claude plugin marketplace add buildio/skills
+claude plugin marketplace add buildio/agent-plugins
 claude plugin install build@build
 ```
 
@@ -36,11 +36,12 @@ claude plugin marketplace remove build
 Run these commands from any folder.
 
 ```sh
-codex plugin marketplace add buildio/skills
+codex plugin marketplace add buildio/agent-plugins
 codex plugin add build@build
+codex mcp login build
 ```
 
-Then start a new Codex session. Ask "Which Build.io skills do you have?" to test it.
+Complete sign-in in your browser. Then start a new Codex session and ask it to list your Build.io apps.
 
 To remove the plugin:
 
@@ -54,10 +55,12 @@ codex plugin marketplace remove build
 This installs the plugin in every supported tool that you have:
 
 ```sh
-npx plugins add buildio/skills
+npx plugins add buildio/agent-plugins
 ```
 
-Use `--target` to pick one tool only. To see what it finds without an install, run `npx plugins discover buildio/skills`.
+Use `--target` to pick one tool only. To preview what it finds, run `npx plugins discover buildio/agent-plugins`.
+
+To uninstall an npx installation from Codex, run `codex plugin list` and copy the full ID for the Build plugin. Pass that ID to `codex plugin remove` (for example, `codex plugin remove build@plugins-cli`).
 
 ### Test from a local copy
 
@@ -66,6 +69,7 @@ Run these in the folder of this repo:
 ```sh
 claude --plugin-dir .
 codex plugin marketplace add .
+codex plugin add build@build
 npx plugins add .
 ```
 
@@ -83,13 +87,13 @@ Deploy and migrate apps on Build.io with [Agent Skills](https://agentskills.io/s
 Install for all six agents in the current project (requires Node.js):
 
 ```sh
-npx skills add buildio/skills --skill build-deploy build-migrate --agent codex claude-code opencode github-copilot grok gemini-cli
+npx skills add buildio/agent-plugins --skill build-deploy build-migrate --agent codex claude-code opencode github-copilot grok gemini-cli
 ```
 
 Or install for all projects:
 
 ```sh
-npx skills add buildio/skills --skill build-deploy build-migrate --agent codex claude-code opencode github-copilot grok gemini-cli --global
+npx skills add buildio/agent-plugins --skill build-deploy build-migrate --agent codex claude-code opencode github-copilot grok gemini-cli --global
 ```
 
 ### Use the skills
